@@ -46,7 +46,6 @@
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
 - Homer (Moved to: https://github.com/homer-dashboard/homer)
 - Ente (Moved to: https://github.com/ente/ente)
-- GPT-SoVITS-WebUI (Moved to: https://github.com/bilibili/GPT-SoVITS)
 - Wealthfolio (Moved to: https://github.com/wealthfolio/wealthfolio)
 - Bulk Crap Uninstaller (Moved to: https://github.com/BCUninstaller/Bulk-Crap-Uninstaller)
 - WSL Manager (Moved to: https://github.com/bostrot/wslmanager)
