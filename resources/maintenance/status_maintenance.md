@@ -2,6 +2,7 @@
 
 ## Potentially Abandoned:
 - WebUI Forge
+- Fooocus
 - GPT crawler
 - GPT4ALL
 - R2R
@@ -9,6 +10,7 @@
 - Persepolis
 - zsh-autosuggestions
 - Quill
+- Script Kit
 - Second Me
 - GitHub Desktop - The Linux Fork
 - CodiMD
@@ -24,6 +26,7 @@
 - Roo Code
 - Void
 - File Browser
+- Ueli
 - windsurf.vim
 - UI-TARS
 - Airweave
@@ -45,6 +48,7 @@
 - Spotube (Moved to: https://github.com/team-spotube/spotube)
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
 - Homer (Moved to: https://github.com/homer-dashboard/homer)
+- Sandstorm (Moved to: https://github.com/sandstorm-org/sandstorm)
 - Ente (Moved to: https://github.com/ente/ente)
 - Wealthfolio (Moved to: https://github.com/wealthfolio/wealthfolio)
 - Bulk Crap Uninstaller (Moved to: https://github.com/BCUninstaller/Bulk-Crap-Uninstaller)
