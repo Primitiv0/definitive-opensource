@@ -19,12 +19,11 @@
 - Plash
 - Phoenix
 - A/B Street
-- percollate
 
 ## Archived:
 - Verba
+- Tabby
 - Roo Code
-- Void
 - File Browser
 - Ueli
 - windsurf.vim
@@ -43,6 +42,7 @@
 ## Rebranded / Moved:
 - Open Intepreter (Moved to: https://github.com/openinterpreter/openinterpreter)
 - LibreChat (Moved to: https://github.com/LibreChat-AI/LibreChat)
+- R2R (Moved to: https://github.com/ehl-markets/R2R)
 - Pelican Panel (Moved to: https://github.com/pelican/panel)
 - OpenUtau (Moved to: https://github.com/openutau/OpenUtau)
 - Spotube (Moved to: https://github.com/team-spotube/spotube)
